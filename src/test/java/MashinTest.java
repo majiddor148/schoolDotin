@@ -22,7 +22,7 @@ public class MashinTest {
     }
 
     class Mashin{
-        
+
     String brand;
     int speed;
 
